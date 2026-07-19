@@ -1,0 +1,20 @@
+# Maven build output
+target/
+
+# Python venv (used only to run the db/*.sql scripts through the SSH tunnel
+# with python-oracledb; see the top-level README)
+.venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Logs
+*.log

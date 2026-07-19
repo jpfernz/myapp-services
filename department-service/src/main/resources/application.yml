@@ -1,0 +1,15 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: department-service
+  datasource:
+    url: jdbc:oracle:thin:@//127.0.0.1:1521/FREEPDB1
+    username: DEPT_SVC
+    password: Dept_Svc_Local1
+    driver-class-name: oracle.jdbc.OracleDriver
+
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true

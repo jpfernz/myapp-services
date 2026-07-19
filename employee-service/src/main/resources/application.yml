@@ -1,0 +1,15 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: employee-service
+  datasource:
+    url: jdbc:oracle:thin:@//127.0.0.1:1521/FREEPDB1
+    username: EMP_SVC
+    password: Emp_Svc_Local1
+    driver-class-name: oracle.jdbc.OracleDriver
+
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true
